@@ -7,7 +7,7 @@
 | ACT_CUM | Missing | | |
 | ACT_EFF | Partial (482 additional, missing 1155) | | |
 | ALL_REG | Partial (0 additional, missing 29) | | |
-| B | Partial (4 additional, missing 10) | Sid | |
+| B | ✅ | | |
 | CAP_BND | Partial (0 additional, missing 19) | | |
 | COM | Partial (263 additional, missing 0) | | |
 | COM_FR | Missing | | |
@@ -18,7 +18,7 @@
 | COM_TSL | Partial (1 additional, missing 0) | | |
 | CUR | Partial (22 additional, missing 21) | | |
 | DATAYEAR | Partial (0 additional, missing 101) | Sid | |
-| E | Partial (4 additional, missing 11) | Sid | |
+| E | ✅ | | |
 | FLO_COST | Missing | | |
 | FLO_DELIV | Partial (199 additional, missing 584) | | |
 | FLO_EMIS | Partial (2899 additional, missing 363) | | |
