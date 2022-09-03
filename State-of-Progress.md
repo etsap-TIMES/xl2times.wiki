@@ -1,4 +1,4 @@
-> 41.9% of ground truth rows present in output (11875/28320)
+> 42.4% of ground truth rows present in output (12001/28320)
 
 | Table | Status | Assignee | Comments |
 | - | - | - | - |
@@ -14,7 +14,7 @@
 | COM_GMAP | Missing | | |
 | COM_GRP | Partial (4 additional, missing 307) | | |
 | COM_LIM | Partial (2 additional, missing 0) | | |
-| COM_PROJ | Partial (5 additional, missing 2105) | | |
+| COM_PROJ | Partial (146 additional, missing 1979) | Sam | |
 | COM_TSL | Partial (1 additional, missing 0) | | |
 | CUR | Partial (22 additional, missing 21) | | |
 | DATAYEAR | Partial (0 additional, missing 101) | Sid | |
