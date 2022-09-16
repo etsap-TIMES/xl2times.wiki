@@ -1,4 +1,4 @@
-> 42.4% of ground truth rows present in output (12001/28320)
+> 54.2% of ground truth rows present in output (15358/28320)
 
 | Table | Status | Assignee | Comments |
 | - | - | - | - |
@@ -11,10 +11,10 @@
 | CAP_BND | Partial (0 additional, missing 19) | | |
 | COM | Partial (263 additional, missing 0) | | |
 | COM_FR | Missing | | |
-| COM_GMAP | Missing | | |
-| COM_GRP | Partial (4 additional, missing 307) | | |
+| COM_GMAP | Partial (3742 additional, missing 5) | | |
+| COM_GRP | Partial (10 additional, missing 51) | | |
 | COM_LIM | Partial (2 additional, missing 0) | | |
-| COM_PROJ | Partial (146 additional, missing 1979) | Sam | **I am worried there is data missing to construct this table**. Many of the commodity curves look exponential with strange bumps. TAVIDOM,TAVIINT,TRAF,TRAPL,TRAPM are always a tiny bit too high e.g. 46.114710522426 vs 46.10427733 |
+| COM_PROJ | Partial (190 additional, missing 1) | | |
 | COM_TSL | Partial (1 additional, missing 0) | | |
 | CUR | Partial (22 additional, missing 21) | | |
 | DATAYEAR | Partial (0 additional, missing 101) | Sid | |
