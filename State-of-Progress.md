@@ -1,4 +1,4 @@
-> 54.2% of ground truth rows present in output (15358/28320)
+> 54.9% of ground truth rows present in output (15560/28320)
 
 | Table | Status | Assignee | Comments |
 | - | - | - | - |
