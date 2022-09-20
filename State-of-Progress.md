@@ -17,7 +17,7 @@
 | COM_PROJ | Partial (190 additional, missing 1) | | |
 | COM_TSL | Partial (1 additional, missing 0) | | |
 | CUR | Partial (22 additional, missing 21) | | |
-| DATAYEAR | Partial (0 additional, missing 101) | Sid | |
+| DATAYEAR | almost ✅ | | Missing value `2168` doesn't exist in raw_tables.txt |
 | E | ✅ | | |
 | FLO_COST | Missing | | |
 | FLO_DELIV | Partial (199 additional, missing 584) | | |
