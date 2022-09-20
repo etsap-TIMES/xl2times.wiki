@@ -9,5 +9,8 @@ Currently, the main script expects the ground truth to be in CSV format so run `
 To compare output csv to ground truth:
 - Use Beyond Compare, with Rules > Alignment > Sorted, Rules > Columns > gear icon > Key
 
+To search within a single excel file:
+- In Excel, Ctrl+F then change Within: Workbook, Look in: Values
+
 To search in a folder of excel files:
 - Use [dnGrep](http://dngrep.github.io/)
