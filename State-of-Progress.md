@@ -63,7 +63,7 @@
 | UC_CAP | Missing with WARNING: Cannot produce table UC_CAP because input table ~UC_T does not exist | | |
 | UC_COMNET | Missing | | |
 | UC_COMPRD | Missing | | |
-| UC_FLO | Missing | | |
+| UC_FLO | Missing | Sam | |
 | UC_N | Missing | | |
 | UC_RHSRT | Missing | | |
 | UC_RHSRTS | Missing | | |
