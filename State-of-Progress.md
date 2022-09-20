@@ -24,8 +24,8 @@
 | FLO_EMIS | Partial (2899 additional, missing 363) | | |
 | FLO_SHAR | Partial (112 additional, missing 108) | | |
 | G_CUREX | Missing | | |
-| G_DRATE | Missing | | |
-| G_YRFR | Missing | | |
+| G_DRATE | Missing with WARNING: Cannot produce table G_DRATE because input table ~TFM_INS does not exist | | |
+| G_YRFR | Missing with WARNING: Cannot produce table G_YRFR because input table ~TFM_INS does not exist | | |
 | IRE_FLO | Missing | | |
 | IRE_PRICE | Partial (2944 additional, missing 894) | | |
 | MODLYEAR | Partial (0 additional, missing 32) | Sid | |
@@ -60,7 +60,7 @@
 | TOP_IRE | Missing | | |
 | UC_ACT | Missing | | |
 | UC_ATTR | Missing | | |
-| UC_CAP | Missing | | |
+| UC_CAP | Missing with WARNING: Cannot produce table UC_CAP because input table ~UC_T does not exist | | |
 | UC_COMNET | Missing | | |
 | UC_COMPRD | Missing | | |
 | UC_FLO | Missing | | |
@@ -70,9 +70,9 @@
 | UC_RHSTS | Missing | | |
 | UC_R_EACH | Missing | | |
 | UNITS | Missing | | |
-| UNITS_ACT | Missing | | |
-| UNITS_CAP | Missing | | |
-| UNITS_COM | Missing | | |
+| UNITS_ACT | Missing with WARNING: Cannot produce table UNITS_ACT because input table ~DefUnits does not exist | | |
+| UNITS_CAP | Missing with WARNING: Cannot produce table UNITS_CAP because input table ~DefUnits does not exist | | |
+| UNITS_COM | Missing with WARNING: Cannot produce table UNITS_COM because input table ~DefUnits does not exist | | |
 | UNITS_MONY | Partial (22 additional, missing 21) | | |
 | VDA_EMCB | Partial (6 additional, missing 6) | | |
 | VDA_FLOP | Partial (0 additional, missing 680) | | |
