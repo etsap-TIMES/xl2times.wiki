@@ -51,7 +51,7 @@
 | PRC_CAPACT | Partial (14 additional, missing 3) | | |
 | PRC_DESC | Partial (1 additional, missing 3) | | |
 | PRC_MAP | Partial (628 additional, missing 112) | | |
-| PRC_RESID | Partial (10220 additional, missing 229) | | |
+| PRC_RESID | Partial (10220 additional, missing 229) | Tom | |
 | PRC_TSL | Partial (10 additional, missing 12) | | |
 | PRC_VINT | Partial (684 additional, missing 0) | | |
 | SHAPE | Missing | | |
