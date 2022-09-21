@@ -1,10 +1,10 @@
 Instead of finding out why a particular table is wrong, it is often more efficient to address printed warnings and TODOs in the code, since these are often the reason behind the wrong table.
 
-> 54.9% of ground truth rows present in output (15560/28320)
+> 65.7% of ground truth rows present in output (18598/28320)
 
 | Table | Status | Assignee | Comments |
 | - | - | - | - |
-| ACT_BND | Partial (468 additional, missing 946) | Niloy | |
+| ACT_BND | Partial (32 additional, missing 2) | Niloy | |
 | ACT_COST | Partial (0 additional, missing 694) | | |
 | ACT_CUM | Missing | | |
 | ACT_EFF | Partial (482 additional, missing 1155) | Tom | |
