@@ -4,6 +4,6 @@ Terms used by Veda and the input Excel files:
 | -- | -- |
 | ACT | Activity |
 | BND | Bound |
-| DEM | Demand |
+| DEM, DEMI, DEMO | Demand {,Input,Output} |
 | FI | Flexible Import |
 | TFM | Transform |
