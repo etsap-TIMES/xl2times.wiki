@@ -6,6 +6,8 @@ Currently, the main script expects the ground truth to be in CSV format so run `
 
 > **NOTE:** the script currently uses a pickle file `raw_tables.pkl` to skip the slow reading of Excel files during development. If the input files change in any way, remember to delete the pickle to force a re-read.
 
+Now you should be able to run `times_excel_reader.py` to generate output.
+
 To compare output csv to ground truth:
 - Use `output/*_missing.csv` and `output/*_additional.csv` files for each table generated when the tool is run
 - Use Beyond Compare, with Rules > Alignment > Sorted, Rules > Columns > gear icon > Key
