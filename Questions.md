@@ -1,5 +1,6 @@
 Ambiguities in the input documentation:
 
+- What happens if PSet_PN has multiple comma-separated elements containing exclusions?  The documentation gives the example *GAS*,-ELCGAS.  What if this was written -ELCGAS,*GAS*?  Would it be equivalent?  If PSet_PN was ELC*,*GAS*,-ELCGAS does the exclusion -ELCGAS apply to both ELC* and *GAS*?  What if it was written *GAS*,-ELCGAS,ELC*?
 - If the value in a TFM_UPD table (page 15) is "-5" does this mean replace with -5 or subtract 5?
 - What happens if two TFM_UPD rows apply changes to the same data?  Do the changes combine? Does the later row have priority?
 - What happens if a TFM_UPD row matches data specified in TFM_INS?
