@@ -1,6 +1,6 @@
 Instead of finding out why a particular table is wrong, it is often more efficient to address printed warnings and TODOs in the code, since these are often the reason behind the wrong table.
 
-> 69.1% of ground truth rows present in output (19583/28320)
+> 70.2% of ground truth rows present in output (19878/28320)
 
 | Table | Status | Assignee | Comments |
 | - | - | - | - |
