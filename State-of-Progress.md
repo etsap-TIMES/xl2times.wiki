@@ -1,10 +1,10 @@
 Instead of finding out why a particular table is wrong, it is often more efficient to address printed warnings and TODOs in the code, since these are often the reason behind the wrong table.
 
-> 70.2% of ground truth rows present in output (19878/28320)
+> 70.4% of ground truth rows present in output (19943/28320)
 
 | Table | Status | Assignee | Comments |
 | - | - | - | - |
-| ACT_BND | Partial (32 additional, missing 2) | Niloy | |
+| ACT_BND | Partial (32 additional, missing 2) | | |
 | ACT_COST | Partial (0 additional, missing 694) | | |
 | ACT_CUM | Missing | | |
 | ACT_EFF | Partial (482 additional, missing 1155) | Tom | |
@@ -30,7 +30,7 @@ Instead of finding out why a particular table is wrong, it is often more efficie
 | G_YRFR | Missing with WARNING: Cannot produce table G_YRFR because input table ~TFM_INS does not exist | | |
 | IRE_FLO | Missing | | |
 | IRE_PRICE | Partial (2944 additional, missing 894) | | |
-| MODLYEAR | Partial (0 additional, missing 32) | Sid | |
+| MODLYEAR | Partial (8 additional, missing 1) | Sid | |
 | NCAP_AF | Partial (2 additional, missing 86) | | |
 | NCAP_AFA | Partial (0 additional, missing 685) | | |
 | NCAP_AFC | Partial (12 additional, missing 206) | | |
@@ -46,7 +46,7 @@ Instead of finding out why a particular table is wrong, it is often more efficie
 | NCAP_START | Partial (7 additional, missing 54) | | |
 | NCAP_TLIFE | Partial (9 additional, missing 10) | | |
 | NRG_TMAP | Partial (300 additional, missing 0) | | |
-| PASTYEAR | Missing | | |
+| PASTYEAR | ✅ | Niloy | |
 | PRC | Partial (1 additional, missing 3) | | |
 | PRC_ACTFLO | Missing | | |
 | PRC_ACTUNT | Partial (854 additional, missing 850) | | |
